@@ -21,6 +21,14 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
+    <parent>
+        <groupId>org.jboss</groupId>
+        <artifactId>jboss-parent</artifactId>
+        <version>51</version>
+        <!-- The empty relativePath makes Maven lookup it in the repository. Missing tag default is ../pom.xml. -->
+        <relativePath/>
+    </parent>
+
 
     <groupId>org.wildfly.jakarta.data</groupId>
     <artifactId>jakarta-data-qbn-tools</artifactId>
@@ -55,8 +63,11 @@
         <antlr.version>4.13.1</antlr.version>
         <arquillian.version>1.8.0.Final</arquillian.version>
         <junit.version>5.10.2</junit.version>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.release>17</maven.compiler.release>
+
+        <!-- Repository Deployment Settings -->
+        <nexus.repository.staging>wildfly-staging</nexus.repository.staging>
+        <nexus.staging.tag>jakarta-data-qbn-tools-${project.version}</nexus.staging.tag>
     </properties>
 
     <dependencyManagement>
