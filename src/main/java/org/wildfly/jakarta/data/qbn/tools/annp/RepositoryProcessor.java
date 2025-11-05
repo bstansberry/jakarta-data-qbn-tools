@@ -9,7 +9,7 @@
  *
  * SPDX-License-Identifier: Apache-2.0
  */
-package ee.jakarta.tck.data.tools.annp;
+package org.wildfly.jakarta.data.qbn.tools.annp;
 
 import javax.annotation.processing.AbstractProcessor;
 import javax.annotation.processing.ProcessingEnvironment;
@@ -28,7 +28,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import ee.jakarta.tck.data.tools.qbyn.QueryByNameInfo;
+import org.wildfly.jakarta.data.qbn.tools.qbyn.QueryByNameInfo;
 import jakarta.data.repository.Repository;
 import jakarta.persistence.Entity;
 

@@ -1,4 +1,4 @@
-package ee.jakarta.tck.data.tools.annp;
+package org.wildfly.jakarta.data.qbn.tools.annp;
 
 import javax.annotation.processing.ProcessingEnvironment;
 import javax.tools.Diagnostic;

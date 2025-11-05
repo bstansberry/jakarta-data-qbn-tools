@@ -2,7 +2,7 @@
 delimiters "#", "#"
 
 /* The base template for creating a repository subinterface
-@repo is a ee.jakarta.tck.data.tools.annp.RepositoryInfo object
+@repo is a annp.org.wildfly.jakarta.data.qbn.tools.RepositoryInfo object
 */
 genRepo(repo) ::= <<
 package #repo.pkg#;
@@ -14,7 +14,7 @@ import #repo.fqn#;
 #tckImports()#
 
 @Repository(dataStore = "#repo.dataStore#")
-@Generated("ee.jakarta.tck.data.tools.annp.RepositoryProcessor")
+@Generated("annp.org.wildfly.jakarta.data.qbn.tools.RepositoryProcessor")
 interface #repo.name#$ extends #repo.name# {
     #repo.methods :{m |
         @Override

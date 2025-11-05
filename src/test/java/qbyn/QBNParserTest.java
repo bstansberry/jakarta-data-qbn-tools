@@ -11,8 +11,8 @@
  */
 package qbyn;
 
-import ee.jakarta.tck.data.tools.qbyn.ParseUtils;
-import ee.jakarta.tck.data.tools.qbyn.QueryByNameInfo;
+import org.wildfly.jakarta.data.qbn.tools.qbyn.ParseUtils;
+import org.wildfly.jakarta.data.qbn.tools.qbyn.QueryByNameInfo;
 import org.antlr.v4.runtime.CharStreams;
 import org.antlr.v4.runtime.CodePointCharStream;
 import org.antlr.v4.runtime.CommonTokenStream;

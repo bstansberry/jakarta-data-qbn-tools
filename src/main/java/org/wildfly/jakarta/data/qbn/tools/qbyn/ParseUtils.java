@@ -9,7 +9,7 @@
  *
  * SPDX-License-Identifier: Apache-2.0
  */
-package ee.jakarta.tck.data.tools.qbyn;
+package org.wildfly.jakarta.data.qbn.tools.qbyn;
 
 import org.antlr.v4.runtime.BaseErrorListener;
 import org.antlr.v4.runtime.CharStreams;

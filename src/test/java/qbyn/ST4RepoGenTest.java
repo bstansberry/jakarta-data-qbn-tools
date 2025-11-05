@@ -11,9 +11,8 @@
  */
 package qbyn;
 
-import ee.jakarta.tck.data.tools.annp.RepositoryInfo;
-import ee.jakarta.tck.data.tools.qbyn.ParseUtils;
-import ee.jakarta.tck.data.tools.qbyn.QueryByNameInfo;
+import org.wildfly.jakarta.data.qbn.tools.annp.RepositoryInfo;
+import org.wildfly.jakarta.data.qbn.tools.qbyn.QueryByNameInfo;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.stringtemplate.v4.ST;
@@ -24,8 +23,8 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
-import static ee.jakarta.tck.data.tools.annp.AnnProcUtils.TCK_IMPORTS;
-import static ee.jakarta.tck.data.tools.annp.AnnProcUtils.TCK_OVERRIDES;
+import static org.wildfly.jakarta.data.qbn.tools.annp.AnnProcUtils.TCK_IMPORTS;
+import static org.wildfly.jakarta.data.qbn.tools.annp.AnnProcUtils.TCK_OVERRIDES;
 
 public class ST4RepoGenTest {
     static String REPO_TEMPLATE = """
