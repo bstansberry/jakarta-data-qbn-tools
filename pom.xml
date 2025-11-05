@@ -26,6 +26,30 @@
     <artifactId>jakarta-data-qbn-tools</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <name>Jakarta Data 1.0 Addendum Query by Name Tools</name>
+    <url>https://github.com/wildfly/jakarta-data-qbn-tools</url>
+
+    <licenses>
+        <license>
+            <name>Apache License 2.0</name>
+            <url>http://repository.jboss.org/licenses/apache-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <scm>
+        <connection>scm:git:git@github.com:wildfly/jakarta-data-qbn-tools.git</connection>
+        <developerConnection>scm:git:git@github.com:wildfly/jakarta-data-qbn-tools.git</developerConnection>
+        <url>https://github.com/wildfly/jakarta-data-qbn-tools</url>
+    </scm>
+
+    <developers>
+        <developer>
+            <id>wildfly.org</id>
+            <name>WildFly Community</name>
+            <organization>wildfly.org</organization>
+            <organizationUrl>https://wildfly.org</organizationUrl>
+        </developer>
+    </developers>
 
     <properties>
         <antlr.version>4.13.1</antlr.version>
